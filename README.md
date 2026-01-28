@@ -1,2 +1,12 @@
 # ASSISTENTE-IA---HELPTHALES
-Assistente em IA criado a partir de engenharia de prompt, com foco em auxiliar nos estudos de programação. Atua como apoio no desenvolvimento do raciocínio lógico, aprendizado contínuo e orientação sobre a área de TI.
+# Assistente de IA para Estudos em Programação
+
+Projeto desenvolvido para auxiliar nos estudos na área de programação.
+O assistente ajuda no raciocínio lógico, esclarece dúvidas e oferece orientações sobre a área de TI.
+
+## Tecnologias
+- Engenharia de Prompt
+- IA Generativa
+
+## Objetivo
+Apoiar o aprendizado contínuo e a evolução na área de desenvolvimento de sistemas.
